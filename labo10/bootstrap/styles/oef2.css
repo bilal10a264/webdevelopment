@@ -1,0 +1,9 @@
+.row > div {
+    background-color: #d9dce1;
+    border: 5px solid white;
+    height: 150px;
+}
+
+.row > div:nth-child(even) {
+    background-color: #a8aeb5;
+}
